@@ -1,0 +1,18 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sickleFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff8b96" />
+      <stop offset="60%" stop-color="#c11f2c" />
+      <stop offset="100%" stop-color="#8f1620" />
+    </linearGradient>
+  </defs>
+  <path
+    d="M60 30
+       C110 30 150 65 150 105
+       C150 145 120 172 82 170
+       C104 150 112 120 96 96
+       C82 74 54 64 34 70
+       C38 48 48 36 60 30 Z"
+    fill="url(#sickleFill)"
+  />
+</svg>

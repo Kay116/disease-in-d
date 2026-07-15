@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "disease-in-d",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--prefix", "disease-in-d"],
+      "port": 5173,
+      "autoPort": true
+    }
+  ]
+}
